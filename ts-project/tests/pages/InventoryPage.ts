@@ -2,6 +2,7 @@ import { Locator, Page } from '@playwright/test';
 
 export class InventoryPage {
   readonly page: Page;
+  readonly title: Locator;
   readonly inventoryItems: Locator;
   readonly menuButton: Locator;
   readonly logoutLink: Locator;
@@ -10,6 +11,7 @@ export class InventoryPage {
 
   constructor(page: Page) {
     this.page = page;
+    this.title = page.locator('.title');
     this.inventoryItems = page.locator('.inventory_item');
     this.menuButton = page.getByRole('button', { name: 'Open Menu' });
     this.shoppingCartBadge = page.locator('.shopping_cart_badge');

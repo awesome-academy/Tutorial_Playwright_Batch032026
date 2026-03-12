@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
-import { CartPage } from '../pages/cart-page';
-import { InventoryPage } from '../pages/inventory-product-page';
-import { LoginPage } from '../pages/login-page';
+import { CartPage } from '../pages/CartPage';
+import { InventoryPage } from '../pages/InventoryPage';
+import { LoginPage } from '../pages/LoginPage';
 
 test.describe('BTTH Hook beforeAll, beforeEach, afterEach, afterAll', () => {
 

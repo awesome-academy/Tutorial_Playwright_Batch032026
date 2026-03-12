@@ -1,6 +1,6 @@
 import { expect } from '@playwright/test';
 import { test } from './fixture_inventory';
-import { CartPage } from '../pages/cart-page';
+import { CartPage } from '../pages/CartPage';
 
 test.describe('Cart Functionality', () => {
 
